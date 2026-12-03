@@ -7,6 +7,8 @@ A web page that shows the `key`, `keyCode` and `code` values for any key you pre
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Status](https://img.shields.io/badge/status-learning%20project-lightgrey?style=flat)
 
+**Live demo:** https://parthu0030.github.io/keyboard-event-checker/
+
 ## Overview
 
 A plain JavaScript project that listens for `keydown` events on the window and renders the event
